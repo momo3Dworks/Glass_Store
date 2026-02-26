@@ -1,0 +1,19 @@
+.universe {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    /* no captura clicks */
+    z-index: -2;
+    /* detrás del hero y del resto */
+    transition: opacity 0.6s ease, filter 0.6s ease;
+}
+
+/* Cuando el hero se “oscurece” */
+.universe.dimmed {
+    opacity: 0.25;
+    /* reduce la intensidad */
+    filter: blur(4px);
+    /* desenfoca ligeramente */
+}
