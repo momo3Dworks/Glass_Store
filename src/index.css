@@ -23,8 +23,13 @@
   scroll-behavior: smooth;
 }
 
-body {
+html {
+  overflow-x: hidden;
   background-color: var(--bg-color);
+}
+
+body {
+  background-color: transparent;
   color: var(--text-primary);
   overflow-x: hidden;
   position: relative;
@@ -131,10 +136,13 @@ body {
 
 .nav-container {
   max-width: 1200px;
+  width: 100%;
   margin: 0 auto;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  padding: 0;
+  margin-left: 0;
 }
 
 .logo {
@@ -418,15 +426,9 @@ body {
     height: 30px;
   }
 
+  /* Ocultar botón 'Productos' en mobile, ya que existe uno gigante en el Hero */
   .nav-links {
-    flex-direction: column;
-    gap: 0.5rem;
-    align-items: flex-start;
-  }
-
-  .btn-nav {
-    padding: 0.4rem 1rem;
-    font-size: 0.9rem;
+    display: none;
   }
 
   .products-grid {
